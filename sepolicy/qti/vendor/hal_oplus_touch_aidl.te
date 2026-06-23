@@ -14,6 +14,8 @@ add_service(hal_oplus_touch_aidl, hal_oplus_touch_aidl_service)
 
 allow vendor_hal_oplus_touch_client hal_oplus_touch_aidl_service:service_manager find;
 
+hal_client_domain(system_app, vendor_hal_oplus_touch)
+
 allow hal_oplus_touch_aidl touchDeamonBinder_service:service_manager find;
 
 binder_call(hal_oplus_touch_aidl, oplus_touchdaemon)
