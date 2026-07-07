@@ -41,3 +41,5 @@ rw_dir_file(hal_oplus_touch_aidl, vendor_sysfs_usb_supply)
 
 set_prop(hal_oplus_touch_aidl, system_oplus_touch_prop)
 set_prop(hal_oplus_touch_aidl, vendor_oplus_touch_prop)
+
+dontaudit hal_oplus_touch_aidl default_prop:file read;
